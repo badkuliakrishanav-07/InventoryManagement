@@ -1,0 +1,2 @@
+1,Pc,5,70000.0,Electronics
+1,Speaker,15,10000.0,Electronics

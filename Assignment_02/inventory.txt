@@ -1,0 +1,2 @@
+1,PC,6,50000.0,ELectronics
+2,Laptop,10,65000.0,Electronics
